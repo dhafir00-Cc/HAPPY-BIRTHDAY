@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Ulang Tahun, Intan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <main class="birthday-shell">
+    <section class="hero" aria-labelledby="pageTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">A special birthday message</p>
+        <h1 id="pageTitle">Selamat Ulang Tahun, Intan</h1>
+        <p class="lead">
+          Hari ini dibuat lebih berkilau untuk seseorang yang pantas dirayakan dengan cara paling hangat.
+        </p>
+
+        <div class="hero-actions" aria-label="Kontrol ucapan">
+          <button class="primary-action" id="playButton" type="button">
+            <span class="play-mark" aria-hidden="true"></span>
+            <span class="button-text">Putar Video</span>
+          </button>
+          <button class="ghost-action" id="revealButton" type="button">Buka Pesan</button>
+        </div>
+      </div>
+
+      <div class="video-stage" aria-label="Video ucapan ulang tahun">
+        <div class="video-orbit" aria-hidden="true"></div>
+        <video id="birthdayVideo" class="birthday-video" controls playsinline preload="metadata">
+          <source src="ultah_compressed.mp4" type="video/mp4">
+          Browser ini belum mendukung pemutar video.
+        </video>
+        <button class="video-cover" id="videoCover" type="button" aria-label="Putar video ucapan ulang tahun">
+          <span class="cover-play" aria-hidden="true"></span>
+          <span class="cover-copy">
+            <span>Ucapan Video</span>
+            <strong>Untuk Intan</strong>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="message-section" aria-label="Pesan ulang tahun">
+      <article class="message-panel is-hidden" id="messagePanel">
+        <p class="message-label">Untuk Intan</p>
+        <p class="typed-message" id="typedMessage"></p>
+      </article>
+
+      <div class="wish-grid" aria-label="Harapan">
+        <article class="wish-card">
+          <span class="wish-number">01</span>
+          <h2>Bahagia</h2>
+          <p>Semoga tawa kecil dan momen besar datang beriringan sepanjang tahun ini.</p>
+        </article>
+        <article class="wish-card">
+          <span class="wish-number">02</span>
+          <h2>Tenang</h2>
+          <p>Semoga setiap langkah terasa lebih ringan, bahkan saat hari sedang ramai.</p>
+        </article>
+        <article class="wish-card">
+          <span class="wish-number">03</span>
+          <h2>Bersinar</h2>
+          <p>Semoga mimpi-mimpi baik makin dekat dan keberanian selalu ikut menemani.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
